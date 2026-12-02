@@ -1,14 +1,15 @@
 ### hey, I'm Kay van Dijk
 
-I tinker with automation, home setups, and small tools, and I send a patch when something I use is wrong.
+I tinker with automation, home setups, and small tools. I also send [patches upstream](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Akaygaaf+-user%3Akaygaaf&type=pullrequests) when something I use is wrong.
 
 Main thing right now is [tattlr](https://github.com/kaygaaf/tattlr). It reads the logs your coding agents leave behind and gives you a rap sheet of what they actually did. It can plant trap creds, and block bad calls live. Nothing leaves the machine.
 
 ```
 brew install kaygaaf/tap/tattlr
+tattlr scan
 ```
 
-Latest release is [v0.4.0](https://github.com/kaygaaf/tattlr/releases/tag/v0.4.0). npm is still 0.3.0. [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs the same check in CI.
+Latest release is [v0.4.0](https://github.com/kaygaaf/tattlr/releases/tag/v0.4.0). npm is still 0.3.0. [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs the same check in CI and has a [v1.0.0 release](https://github.com/kaygaaf/tattlr-action/releases/tag/v1.0.0).
 
 A few other small tools:
 
