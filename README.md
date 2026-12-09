@@ -9,7 +9,7 @@ brew install kaygaaf/tap/tattlr
 tattlr scan
 ```
 
-Latest release is [v0.4.0](https://github.com/kaygaaf/tattlr/releases/tag/v0.4.0). npm is still 0.3.0. [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs the same check in CI and has a [v1.0.0 release](https://github.com/kaygaaf/tattlr-action/releases/tag/v1.0.0).
+[v0.4.0](https://github.com/kaygaaf/tattlr/releases/tag/v0.4.0) adds checks for GitHub workflows and local checkouts. Get it from the [Homebrew tap](https://github.com/kaygaaf/homebrew-tap) or GitHub Releases. npm is still on 0.3.0. [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs the same check in CI and has a [v1.0.0 release](https://github.com/kaygaaf/tattlr-action/releases/tag/v1.0.0).
 
 A few other small tools:
 
