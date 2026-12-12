@@ -1,25 +1,22 @@
-### hey, I'm Kay van Dijk
+### Hey, I'm Kay van Dijk
 
-I tinker with automation, home setups, and small tools. I also send [patches upstream](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Akaygaaf+-user%3Akaygaaf&type=pullrequests) when something I use is wrong.
+I build small tools for the terminal and my Home Assistant setup. When I track down a bug in someone else's project, I like to [send a patch](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Akaygaaf+-user%3Akaygaaf&type=pullrequests) with a test that catches it.
 
-Main thing right now is [tattlr](https://github.com/kaygaaf/tattlr). It reads the logs your coding agents leave behind and gives you a rap sheet of what they actually did. It can plant trap creds, and block bad calls live. Nothing leaves the machine.
+One question behind [tattlr](https://github.com/kaygaaf/tattlr): what could run when I open this repo in a coding agent?
 
-```
+```sh
 brew install kaygaaf/tap/tattlr
-tattlr scan
+cd path/to/checkout
+tattlr repo
 ```
 
-[v0.4.0](https://github.com/kaygaaf/tattlr/releases/tag/v0.4.0) adds checks for GitHub workflows and local checkouts. Get it from the [Homebrew tap](https://github.com/kaygaaf/homebrew-tap) or GitHub Releases. npm is still on 0.3.0. [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs the same check in CI and has a [v1.0.0 release](https://github.com/kaygaaf/tattlr-action/releases/tag/v1.0.0).
+`tattlr repo` looks for things like startup hooks without running the code. To see what an agent already did, `tattlr scan` reads its local logs. That's the check [tattlr-action](https://github.com/kaygaaf/tattlr-action) runs in CI.
 
-A few other small tools:
+A few more tools:
 
-- [dotenv-guard](https://github.com/kaygaaf/dotenv-guard): pre-commit hook that stops `.env` files and obvious secrets from getting committed
-- [compose-env](https://github.com/kaygaaf/compose-env): which `${VARS}` a compose file needs, without printing values
-- [busy-port](https://github.com/kaygaaf/busy-port): what's sitting on port 8080?
-- [ha-yaml-kit](https://github.com/kaygaaf/ha-yaml-kit): checks for Home Assistant automation YAML
+- [compose-env](https://github.com/kaygaaf/compose-env) lists the variables a Compose file needs without printing their values.
+- [ha-yaml-kit](https://github.com/kaygaaf/ha-yaml-kit) checks Home Assistant automations for mistakes in the YAML.
+- [dotenv-guard](https://github.com/kaygaaf/dotenv-guard) checks staged files for secrets before you commit.
+- [busy-port](https://github.com/kaygaaf/busy-port) tells you what's listening on port 8080.
 
-If something here helps you out, coffee's always welcome:
-
-**[Support on Ko-fi](https://ko-fi.com/kayorama)**
-
-Site: [kayorama.nl](https://kayorama.nl)
+[kayorama.nl](https://kayorama.nl) · [Buy me a coffee](https://ko-fi.com/kayorama)
